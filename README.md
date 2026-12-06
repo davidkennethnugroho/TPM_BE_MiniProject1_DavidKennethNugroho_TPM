@@ -1,2 +1,1 @@
-# TPM_BE_MiniProject1_DavidKennethNugroho_TPM
-web untuk mendata tontonan
+web sederhana untuk mendata tontonan yang sudah kita tonton

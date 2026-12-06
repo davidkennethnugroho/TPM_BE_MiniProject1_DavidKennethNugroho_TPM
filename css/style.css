@@ -1,0 +1,17 @@
+body {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 6px;
+}
+
+.hidden {
+  display: none;
+}
