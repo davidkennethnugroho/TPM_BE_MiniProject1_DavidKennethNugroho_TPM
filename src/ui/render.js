@@ -27,7 +27,6 @@ export const renderTable = (items, tbodyEl) => {
     const tdRating = document.createElement('td');
     tdRating.textContent = `${rating} / 10`;
 
-    // Kolom tombol Edit & Hapus
     const tdAction = document.createElement('td');
 
     const editBtn = document.createElement('button');
